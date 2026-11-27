@@ -1,14 +1,14 @@
 # Jamaica: case law in git
 
-Judgments of the Judicial Committee of the Privy Council (on appeal from Jamaica), the Court of Appeal of Jamaica and the Supreme Court of Judicature of Jamaica, as the Legal Information Portal of Jamaica ([lipj.gov.jm](https://lipj.gov.jm)) publishes them: one file and one commit per decision, dated noon America/Jamaica on the day of judgment printed in the text. Private.
+Judgments of the Judicial Committee of the Privy Council (on appeal from Jamaica), the Court of Appeal of Jamaica and the Supreme Court of Judicature of Jamaica, as the Legal Information Portal of Jamaica ([lipj.gov.jm](https://lipj.gov.jm)) and the courts' own websites ([supremecourt.gov.jm](https://supremecourt.gov.jm/content/judgments), [courtofappeal.gov.jm](https://courtofappeal.gov.jm)) publish them: one file and one commit per decision, dated noon America/Jamaica on the day of judgment printed in the text. Private.
 
-**What is in it now:** 145 decisions (81 Privy Council, 26 Court of Appeal, 38 Supreme Court), 1960s to 2025, under `privy-council/`, `court-of-appeal/` and `supreme-court/`, by year. The portal holds 198 judgments; the rest are listed below.
+**What is in it now:** 2,609 decisions (81 Privy Council, 2,069 Court of Appeal, 459 Supreme Court), 1960s to 2026, under `privy-council/`, `court-of-appeal/` and `supreme-court/`, by year. LIPJ holds 198 judgments; the rest of those are listed below.
 
-The text is the portal's own machine-read text of each judgment, as its API serves it; no OCR is run here, and it is not checked against the scan. Each commit carries `Court:`, `Decided:`, `In-force:`, `Lipj-record:` and `Source-pdf:` trailers.
+The LIPJ text is the portal's own machine-read text of each judgment, as its API serves it; the courts' judgments are the text layer of the PDFs on their websites, dated on the website's date of delivery (`Neutral-citation:` and `Source-pdf:` trailers). No OCR is run here: the courts' scanned PDFs without a text layer (about 2,000, mostly before 2010) are left out, as are judgments already taken from LIPJ. Each commit carries `Court:`, `Decided:`, `In-force:`, `Lipj-record:` and `Source-pdf:` trailers.
 
 ## Left out
 
-Protected matters (children, adoption, family and matrimonial disputes, including parties who share a surname, sexual offences, anonymised parties) are not taken. Also left out: decisions with no day of judgment the reader could find, and the portal's test entries.
+Protected matters (children, adoption, family and matrimonial disputes, including parties who share a surname, sexual offences, anonymised parties) are not taken; for the courts' websites this is judged from the title, the neutral citation (`Fam`) and the opening of the judgment text, and about 450 judgments are left out on that ground (not listed here). Also left out: decisions with no day of judgment the reader could find, and the portal's test entries.
 
 - Bernard Pianka et al v The Queeen (record 90318): protected matter (title names a child, family or sexual-offence matter, or anonymised parties)
 - Crooks and the AG v Jennifer Ebanks (record 90329): protected matter (title names a child, family or sexual-offence matter, or anonymised parties)
