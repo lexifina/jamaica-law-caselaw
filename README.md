@@ -1,6 +1,6 @@
 # Jamaica: case law in git
 
-Judgments of the Judicial Committee of the Privy Council (on appeal from Jamaica), the Court of Appeal of Jamaica and the Supreme Court of Judicature of Jamaica, as the Legal Information Portal of Jamaica ([lipj.gov.jm](https://lipj.gov.jm)) and the courts' own websites ([supremecourt.gov.jm](https://supremecourt.gov.jm/content/judgments), [courtofappeal.gov.jm](https://courtofappeal.gov.jm)) publish them: one file and one commit per decision, dated noon America/Jamaica on the day of judgment printed in the text. Private.
+Judgments of the Judicial Committee of the Privy Council (on appeal from Jamaica), the Court of Appeal of Jamaica and the Supreme Court of Judicature of Jamaica, as the Legal Information Portal of Jamaica ([lipj.gov.jm](https://lipj.gov.jm)) and the courts' own websites ([supremecourt.gov.jm](https://supremecourt.gov.jm/content/judgments), [courtofappeal.gov.jm](https://courtofappeal.gov.jm)) publish them: one file and one commit per decision, dated noon America/Jamaica on the day of judgment printed in the text.
 
 **What is in it now:** 2,609 decisions (81 Privy Council, 2,069 Court of Appeal, 459 Supreme Court), 1960s to 2026, under `privy-council/`, `court-of-appeal/` and `supreme-court/`, by year. LIPJ holds 198 judgments; the rest of those are listed below.
 
