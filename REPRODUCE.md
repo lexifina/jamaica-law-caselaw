@@ -1,0 +1,3 @@
+# How this repository was made
+
+Built by Lexifina's jmcaselaw scripts. fetch.py reads the judgment listings of supremecourt.gov.jm (/content/judgments, all years) and courtofappeal.gov.jm (civil and criminal judgments and their endorsement and memoranda lists, year by year), opens each judgment's page for its neutral citation and PDF, and keeps the PDF's text layer (pdftotext; no OCR); Privy Council appeals from Jamaica are copied from Lexifina's jcpc.uk fetch. The decisions published before 7 December 2026 (from LIPJ and the two courts' websites) keep their original commit records. build.py writes one file and one commit per decision in decision-date order and leaves out protected matters. To check a decision, open the URL in its `Source:` trailer.
